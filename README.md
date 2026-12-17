@@ -2,6 +2,8 @@
 
 **Full-Stack & AI/ML Developer** · Computer Science graduate, Jerusalem Multidisciplinary College (formerly Hadassah Academic College)
 
+🌐 **Portfolio:** [ahmadsu02.github.io](https://ahmadsu02.github.io)
+
 I build products end to end, from the database and API to the UI, and I like putting machine learning and LLMs to work on real problems. One of my products is live in production and another is about to launch.
 
 ## 🚀 Products I've built
@@ -29,4 +31,4 @@ I build products end to end, from the database and API to the UI, and I like put
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/ahmad-sublaban-175708261) · [ahmadsublaban035@gmail.com](mailto:ahmadsublaban035@gmail.com)
+[Portfolio](https://ahmadsu02.github.io) · [LinkedIn](https://www.linkedin.com/in/ahmad-sublaban-175708261) · [ahmadsublaban035@gmail.com](mailto:ahmadsublaban035@gmail.com)
